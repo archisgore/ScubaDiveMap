@@ -27,8 +27,8 @@ var lakeWashingtonBathyOverlay;
 const maxMarkerClusterZoom = 15;
 
 // for debugging map points locally
-//const MARKER_URL = "https://raw.githubusercontent.com/archisgore/dive-site-markers/master/markers.json"
-const MARKER_URL = "http://localhost:3000/markers.json";
+const MARKER_URL = "https://raw.githubusercontent.com/archisgore/dive-site-markers/master/markers.json";
+//const MARKER_URL = "http://localhost:3000/markers.json";
 
 function initMap() {
     map = new google.maps.Map(document.getElementById('map'), {
